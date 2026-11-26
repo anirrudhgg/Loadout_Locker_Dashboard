@@ -35,7 +35,7 @@ flutter test            # widget tests
 ├── test/widget_test.dart   Widget tests: navigation, saving settings, input filtering
 ├── web/                    Flutter web entry point
 ├── screenshots/            Screenshots used in this README
-└── Loadout Locker Presentation.pptx
+└── docs/                   Project presentation (Loadout Locker Presentation.pptx)
 ```
 
 ## How it works
